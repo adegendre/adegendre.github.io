@@ -18,7 +18,7 @@ We estimate the impact on child health of the unanticipated introduction of the 
 
 
 **Detecting Local Non-Compliance with Random Treatment Assignment in Quasi-Experiments**, with <a href="https://sites.google.com/view/nsalamanca/home">Nicolás Salamanca</a>.\
-(*Resubmitted* to the **Journal of the European Economics Association**).\
+(*Resubmitted* to the **Journal of the European Economic Association**).\
 <details>
 <summary>Abstract</summary>
 We develop a method to detect local non-compliance with a random treatment to recover valid quasi-experiments from existing data. Our approach combines simulation-based methods and latent class modelling in an intuitive way, can detect and characterize non-compliant risk sets, and is computationally undemanding. To illustrate its usefulness, we use it to estimate ability peer effects in Taiwan, where we have unusually rich data and a national mandate to randomly assign students to classrooms within schools, but with partial non-compliance. After recovering a valid quasi-experiment, we first estimate ability peer effects in line with other studies. We then document precisely estimated null effects on 18 potential mechanisms, many of which have been hypothesized but never tested. Our application shows how to use our method to expand the causal evidence base using existing datasets.
